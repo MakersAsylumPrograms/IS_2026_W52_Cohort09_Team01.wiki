@@ -1,17 +1,19 @@
 # Day 5 · Saturday, 26 Dec 2026
 
-**Theme:** Storytelling, finishing and final testing
+**Theme:** College applications workshop, finishing and final testing
 
 ## Schedule
 | Time | Session |
 |---|---|
 | Morning | Morning brief |
-| 10:30 | Storytelling Workshop |
+| 10:30 | Workshop with a counsellor from Crimson Education |
 | Day | Team work with mentors |
 | Evening | Board games |
 
-## Storytelling Workshop
-- Learnt how to tell the story of our project clearly: the problem, who it is for, and what our product does.
+## Workshop with Crimson Education
+- A counsellor from Crimson Education talked to us about college applications.
+- Learnt what makes an application stand out: real projects, showing what you built and learnt, and telling your own story clearly.
+- Projects like STRYK, with a public GitHub repo and wiki, are a good way to show this.
 
 ## What we worked on
 - **More hardware tests:** IMU register test, FSR and IMU together, and OLED display test.
